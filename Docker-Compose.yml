@@ -1,0 +1,9 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: Docker.frontend   # matches the filename you saved
+    container_name: hospital-frontend
+    ports:
+      - "8080:80"   # host:container port mapping
+    restart: unless-stopped
